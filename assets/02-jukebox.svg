@@ -1,0 +1,72 @@
+<svg width="896" height="368" viewBox="0 0 896 368" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="scan2" width="4" height="4" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="4" y2="0" stroke="#ffffff" stroke-opacity="0.018" stroke-width="1"/>
+    </pattern>
+    <style>
+      .mono { font-family: 'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+      .cjk { font-family: 'Cascadia Code', Consolas, 'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans CJK SC', sans-serif; }
+      .onair-dot { animation: pulse 2s ease-in-out infinite; }
+      @keyframes pulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.3; }
+      }
+    </style>
+  </defs>
+
+  <!-- Outer Frame -->
+  <rect x="0.5" y="0.5" width="895" height="367" rx="12" fill="#0b0f16" stroke="#26303d"/>
+  <!-- Header Bar -->
+  <path d="M 1 12.5 Q 1 1 12.5 1 L 883.5 1 Q 895 1 895 12.5 L 895 46 L 1 46 Z" fill="#121822"/>
+  <line x1="1" y1="46" x2="895" y2="46" stroke="#212936" stroke-width="1"/>
+
+  <text x="24" y="28" class="cjk" font-size="12.5" font-weight="700" fill="#e6edf3" letter-spacing="1.2">[ JUKEBOX // FM 103.5 · 安全屋磁带架 ]</text>
+
+  <circle class="onair-dot" cx="732" cy="24" r="3.8" fill="#ff5c77"/>
+  <text x="872" y="28" text-anchor="end" class="mono" font-size="11.5" font-weight="700" fill="#ff758f" letter-spacing="1.1">ON AIR · 4 TAPES</text>
+
+  <!-- TAPE A -->
+  <g transform="translate(26, 68)">
+    <rect x="0" y="0" width="3" height="48" rx="1.5" fill="#f7b267"/>
+    <text x="16" y="14" class="mono" font-size="12.5" font-weight="700" fill="#f7b267" letter-spacing="0.8">TAPE A</text>
+    <text x="86" y="14" class="mono" font-size="12.5" fill="#484f58">::</text>
+    <text x="110" y="14" class="mono" font-size="13" font-weight="700" fill="#ffffff" letter-spacing="0.5">PRISM &amp; MONOLITH</text>
+    <text x="844" y="14" text-anchor="end" class="cjk" font-size="11.5" fill="#8b949e">// 黄金摇滚骨架——三棱镜、齐柏林飞艇与红砖墙</text>
+    <text x="16" y="40" class="mono" font-size="12" fill="#c9d1d9">Pink Floyd · Led Zeppelin · The Beatles · The Who · Black Sabbath · Guns N' Roses</text>
+  </g>
+  <line x1="26" y1="132" x2="870" y2="132" stroke="#1b222e" stroke-width="1"/>
+
+  <!-- TAPE B -->
+  <g transform="translate(26, 148)">
+    <rect x="0" y="0" width="3" height="48" rx="1.5" fill="#ff758f"/>
+    <text x="16" y="14" class="mono" font-size="12.5" font-weight="700" fill="#ff758f" letter-spacing="0.8">TAPE B</text>
+    <text x="86" y="14" class="mono" font-size="12.5" fill="#484f58">::</text>
+    <text x="110" y="14" class="mono" font-size="13" font-weight="700" fill="#ffffff" letter-spacing="0.5">DISTORTION &amp; YOUTH</text>
+    <text x="844" y="14" text-anchor="end" class="cjk" font-size="11.5" fill="#8b949e">// 失真吉他、朋克反骨与午夜狂奔</text>
+    <text x="16" y="40" class="mono" font-size="12" fill="#c9d1d9">Green Day · Nirvana · Oasis · The Smiths · The Black Keys · Franz Ferdinand · Two Door Cinema Club</text>
+  </g>
+  <line x1="26" y1="212" x2="870" y2="212" stroke="#1b222e" stroke-width="1"/>
+
+  <!-- TAPE C -->
+  <g transform="translate(26, 228)">
+    <rect x="0" y="0" width="3" height="48" rx="1.5" fill="#4cc9f0"/>
+    <text x="16" y="14" class="mono" font-size="12.5" font-weight="700" fill="#4cc9f0" letter-spacing="0.8">TAPE C</text>
+    <text x="86" y="14" class="mono" font-size="12.5" fill="#484f58">::</text>
+    <text x="110" y="14" class="mono" font-size="13" font-weight="700" fill="#ffffff" letter-spacing="0.5">DAWN FM &amp; PULSAR</text>
+    <text x="844" y="14" text-anchor="end" class="cjk" font-size="11.5" fill="#8b949e">// 霓虹、太空放克与永不打烊的午夜电波</text>
+    <text x="16" y="40" class="mono" font-size="12" fill="#c9d1d9">Michael Jackson · Prince · The Weeknd · Daft Punk · L'Impératrice · Cory Wong · Jamiroquai</text>
+  </g>
+  <line x1="26" y1="292" x2="870" y2="292" stroke="#1b222e" stroke-width="1"/>
+
+  <!-- TAPE D -->
+  <g transform="translate(26, 304)">
+    <rect x="0" y="0" width="3" height="46" rx="1.5" fill="#c9d1d9"/>
+    <text x="16" y="14" class="mono" font-size="12.5" font-weight="700" fill="#d0d7de" letter-spacing="0.8">TAPE D</text>
+    <text x="86" y="14" class="mono" font-size="12.5" fill="#484f58">::</text>
+    <text x="110" y="14" class="mono" font-size="13" font-weight="700" fill="#ffffff" letter-spacing="0.5">AFTER MIDNIGHT</text>
+    <text x="844" y="14" text-anchor="end" class="cjk" font-size="11.5" fill="#8b949e">// 关灯以后、雨天和一个人发呆时的 BGM</text>
+    <text x="16" y="39" class="cjk" font-size="12" fill="#c9d1d9">Frank Ocean (Blonde) · Lamp (恋人へ) · 陶喆 (黑色柳丁) · Keane · Daniel Caesar</text>
+  </g>
+
+  <rect x="1" y="1" width="894" height="366" rx="12" fill="url(#scan2)"/>
+</svg>
