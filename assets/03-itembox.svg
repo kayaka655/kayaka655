@@ -1,0 +1,65 @@
+<svg width="896" height="368" viewBox="0 0 896 368" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="scan3" width="4" height="4" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="4" y2="0" stroke="#ffffff" stroke-opacity="0.018" stroke-width="1"/>
+    </pattern>
+    <style>
+      .mono { font-family: 'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+      .cjk { font-family: 'Cascadia Code', Consolas, 'Microsoft YaHei UI', 'PingFang SC', 'Noto Sans CJK SC', sans-serif; }
+    </style>
+  </defs>
+
+  <!-- Outer Frame -->
+  <rect x="0.5" y="0.5" width="895" height="367" rx="12" fill="#0b0f16" stroke="#26303d"/>
+  <!-- Header Bar -->
+  <path d="M 1 12.5 Q 1 1 12.5 1 L 883.5 1 Q 895 1 895 12.5 L 895 46 L 1 46 Z" fill="#121822"/>
+  <line x1="1" y1="46" x2="895" y2="46" stroke="#212936" stroke-width="1"/>
+
+  <text x="24" y="28" class="cjk" font-size="12.5" font-weight="700" fill="#e6edf3" letter-spacing="1.2">[ ITEM BOX // 道具箱与游戏存档 ]</text>
+  <text x="872" y="28" text-anchor="end" class="mono" font-size="11.5" font-weight="700" fill="#7ee787" letter-spacing="1.1">SLOTS: [ ■ ■ ■ ■ ] 04 / 04</text>
+
+  <!-- SLOT 01 -->
+  <g transform="translate(26, 68)">
+    <rect x="0" y="0" width="3" height="48" rx="1.5" fill="#3fb950"/>
+    <text x="16" y="14" class="mono" font-size="12.5" font-weight="700" fill="#7ee787" letter-spacing="0.8">SLOT 01</text>
+    <text x="96" y="14" class="mono" font-size="12.5" fill="#484f58">::</text>
+    <text x="120" y="14" class="cjk" font-size="13.5" font-weight="700" fill="#ffffff">Resident Evil 全系列 (0 ~ Village &amp; Revelations)</text>
+    <text x="844" y="14" text-anchor="end" class="mono" font-size="11" fill="#6e7681">SURVIVAL HORROR</text>
+    <text x="16" y="40" class="cjk" font-size="12.5" fill="#8b949e">// 生存恐怖大满贯 · 墨带、绿草药，还有推开安全屋门那一刻的安心感</text>
+  </g>
+  <line x1="26" y1="132" x2="870" y2="132" stroke="#1b222e" stroke-width="1"/>
+
+  <!-- SLOT 02 -->
+  <g transform="translate(26, 148)">
+    <rect x="0" y="0" width="3" height="48" rx="1.5" fill="#ff5c77"/>
+    <text x="16" y="14" class="mono" font-size="12.5" font-weight="700" fill="#ff758f" letter-spacing="0.8">SLOT 02</text>
+    <text x="96" y="14" class="mono" font-size="12.5" fill="#484f58">::</text>
+    <text x="120" y="14" class="mono" font-size="13.5" font-weight="700" fill="#ffffff">Dead Cells · The Binding of Isaac: Rebirth</text>
+    <text x="844" y="14" text-anchor="end" class="mono" font-size="11" fill="#6e7681">ENDLESS RUNS</text>
+    <text x="16" y="40" class="cjk" font-size="12.5" fill="#8b949e">// 无尽地牢与死磕 · 一局接一局的随机构筑与受苦美学</text>
+  </g>
+  <line x1="26" y1="212" x2="870" y2="212" stroke="#1b222e" stroke-width="1"/>
+
+  <!-- SLOT 03 -->
+  <g transform="translate(26, 228)">
+    <rect x="0" y="0" width="3" height="48" rx="1.5" fill="#58a6ff"/>
+    <text x="16" y="14" class="mono" font-size="12.5" font-weight="700" fill="#58a6ff" letter-spacing="0.8">SLOT 03</text>
+    <text x="96" y="14" class="mono" font-size="12.5" fill="#484f58">::</text>
+    <text x="120" y="14" class="cjk" font-size="13.5" font-weight="700" fill="#ffffff">神之天平 (ASTLIBRA Revision) · Terraria (+ tModLoader)</text>
+    <text x="844" y="14" text-anchor="end" class="mono" font-size="11" fill="#6e7681">PIXEL EPICS</text>
+    <text x="16" y="40" class="cjk" font-size="12.5" fill="#8b949e">// 像素史诗与自由建造 · 越挖越深的宝藏与独立游戏的浪漫</text>
+  </g>
+  <line x1="26" y1="292" x2="870" y2="292" stroke="#1b222e" stroke-width="1"/>
+
+  <!-- SLOT 04 -->
+  <g transform="translate(26, 304)">
+    <rect x="0" y="0" width="3" height="46" rx="1.5" fill="#f2cc60"/>
+    <text x="16" y="14" class="mono" font-size="12.5" font-weight="700" fill="#f2cc60" letter-spacing="0.8">SLOT 04</text>
+    <text x="96" y="14" class="mono" font-size="12.5" fill="#484f58">::</text>
+    <text x="120" y="14" class="cjk" font-size="13.5" font-weight="700" fill="#ffffff">Thronefall《王权陨落》 · 纵横秘湾 Corsair Cove</text>
+    <text x="844" y="14" text-anchor="end" class="mono" font-size="11" fill="#6e7681">STRATEGY &amp; VOYAGE</text>
+    <text x="16" y="39" class="cjk" font-size="12.5" fill="#8b949e">// 轻策略与奇遇 · 极简规则里藏着最纯粹的快乐</text>
+  </g>
+
+  <rect x="1" y="1" width="894" height="366" rx="12" fill="url(#scan3)"/>
+</svg>
