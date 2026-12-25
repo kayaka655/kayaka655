@@ -97,7 +97,7 @@ I'm <b>Sakura kayaka</b> (<code>@kayaka655</code>) — building strange worlds i
   <kbd>CONDITION: FINE</kbd> <kbd>FM 103.5 · ON AIR</kbd> <kbd>INK RIBBON × 04</kbd>
 </p>
 <details>
-  <summary><kbd>&gt; YES</kbd> &nbsp;<code>"Would you like to save your progress?"</code> <sub>（点击存档或留言 / Click to save）</sub></summary>
+  <summary><kbd>&gt; YES</kbd> &nbsp;<code>"Would you like to save your progress?"</code> &nbsp;<i>（点击存档或联系 / Click to save）</i></summary>
 
 ```diff
 + [ SAVED ] INK RIBBON CONSUMED  ::  03 REMAINING
@@ -105,11 +105,15 @@ I'm <b>Sakura kayaka</b> (<code>@kayaka655</code>) — building strange worlds i
 + MESSAGE  :: "You are safe here. I'll see you on the dark side of the moon."
 ```
 
+> 📧 **Email / 联系邮箱**：[1540290250@qq.com](mailto:1540290250@qq.com)  
+> ✍️ **Guestbook / 墨带留言本**：[点击留一张存档纸条 →](https://github.com/kayaka655/kayaka655/issues/new?title=SAVE+LOG+%2F%2F+Visitor&body=%23%23%23+%E6%8E%A8%E9%97%A8%E8%BF%9B%E6%9D%A5%E6%AD%87%E4%BC%9A%E5%84%BF+%2F+Leave+a+Save+Note%0A%0A-+**Now+Spinning+%2F+%E6%9C%80%E8%BF%91%E5%9C%A8%E5%90%AC%EF%BC%9A**+%0A-+**Now+Playing+%2F+%E6%9C%80%E8%BF%91%E5%9C%A8%E7%8E%A9%EF%BC%9A**+%0A-+**Note+%2F+%E7%95%99%E8%A8%80%EF%BC%9A**+)
+
 </details>
 
 <h3>🧭 Where to find me</h3>
 <p>
   <a href="https://github.com/kayaka655" target="_blank"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-%2312100E.svg?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="mailto:1540290250@qq.com"><img alt="Email" src="https://img.shields.io/badge/Email-1540290250%40qq.com-12B7F5?style=for-the-badge&logo=tencentqq&logoColor=white" /></a>
   <a href="https://github.com/kayaka655/kayaka655/issues/new?title=SAVE+LOG+%2F%2F+Visitor&body=%23%23%23+%E6%8E%A8%E9%97%A8%E8%BF%9B%E6%9D%A5%E6%AD%87%E4%BC%9A%E5%84%BF+%2F+Leave+a+Save+Note%0A%0A-+**Now+Spinning+%2F+%E6%9C%80%E8%BF%91%E5%9C%A8%E5%90%AC%EF%BC%9A**+%0A-+**Now+Playing+%2F+%E6%9C%80%E8%BF%91%E5%9C%A8%E7%8E%A9%EF%BC%9A**+%0A-+**Note+%2F+%E7%95%99%E8%A8%80%EF%BC%9A**+" target="_blank"><img alt="Leave a Save Note" src="https://img.shields.io/badge/Ink_Ribbon_Guestbook-2ea44f?style=for-the-badge&logo=markdown&logoColor=white" /></a>
 </p>
 
